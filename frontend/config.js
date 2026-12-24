@@ -1,0 +1,2 @@
+window.CONFYBNB_API_URL = window.CONFYBNB_API_URL || '';
+window.CONFYBNB_ADMIN_API_URL = window.CONFYBNB_ADMIN_API_URL || '';
